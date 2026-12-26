@@ -9,7 +9,7 @@ When contemplating whether or not I should read [The Three-Body Problem](<https:
 
 Well, obviously it was excellent. The way Liu Cixin puzzles together a multi-threaded story in a hypothetical future world with such detail and imagination is very impressive. He loves a twist, and the high stakes of "survival of all humanity" really keeps you invested. Like my last review though, I could write thousands of words of praise for the author, but who cares for that because everyone already loves the book, and endless praise has already been writen. Here are some plot points that don't make sense to me, or I found funny.
 
-![The "always has been" meme, but the guy shooting is captioned: "Zhend Beihei" and the guy getting shot is captioned: "Solid State Rocket Enjoyer".](/images/blog/the-dark-forest-review/zhang_shoot.png)
+![The "always has been" meme, but the guy shooting is captioned: "Zhang Beihei" and the guy getting shot is captioned: "Solid State Rocket Enjoyer".](/images/blog/the-dark-forest-review/zhang_shoot.png)
 
 ## The Chain of Believability
 
