@@ -1,7 +1,9 @@
 {
   "private": true,
   "scripts": {
+    "prebuild": "node scripts/generate-blog-image-sizes.mjs",
     "build": "next build",
+    "predev": "node scripts/generate-blog-image-sizes.mjs",
     "dev": "next dev",
     "start": "next start"
   },
