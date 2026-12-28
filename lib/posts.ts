@@ -1,7 +1,9 @@
 import fs from "fs";
 import matter from "gray-matter";
-import { imageSize } from "image-size";
-import path, { join } from "path";
+import path from "path";
+// Precomputed dimensions for images in public/images/blog, so image files
+// don't need to be read with fs (and traced into serverless bundles) at runtime.
+import blogImageSizes from "./blog-image-sizes.json";
 
 const postsDirectory = path.join(process.cwd(), "posts");
 
@@ -111,16 +113,12 @@ export async function getPostData(id: string): Promise<AllPostData> {
   while (!(match = iterator.next()).done) {
     const [, src] = match.value;
 
-    try {
-      const imagePath = join("public", src.replace(/^\/+/, ""));
-      const imageBuffer = fs.readFileSync(imagePath);
-      const { width, height } = imageSize(imageBuffer);
-
-      if (width && height) {
-        imageSizes[src] = { width, height };
-      }
-    } catch (err) {
-      console.error(`Can't get dimensions for ${src}:`, err);
+    const dimensions = (blogImageSizes as Record<string, number[]>)[src];
+    if (dimensions) {
+      const [width, height] = dimensions;
+      imageSizes[src] = { width, height };
+    } else {
+      console.error(`Can't get dimensions for ${src}`);
     }
   }
 
