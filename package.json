@@ -12,7 +12,6 @@
     "@tailwindcss/typography": "^0.5.19",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.0.0",
-    "cookies-next": "^6.1.1",
     "cursor-effects": "^1.0.18",
     "date-fns": "^4.1.0",
     "echarts": "^6.0.0",
@@ -21,17 +20,14 @@
     "highlight.js": "^11.11.1",
     "image-size": "^2.0.2",
     "js-confetti": "^0.13.1",
-    "katex": "^0.19.6",
-    "leaflet": "^1.9.4",
+    "katex": "^0.19.8",
     "next": "^16.2.4",
     "papaparse": "^5.5.3",
     "pigeon-maps": "^0.22.1",
     "plotly.js": "^4.4.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
-    "react-intersection-observer": "^10.0.3",
     "react-katex": "^3.1.0",
-    "react-leaflet": "^5.0.0",
     "react-loading-skeleton": "^3.5.0",
     "react-markdown": "^10.1.0",
     "react-plotly.js": "^4.1.0",
@@ -46,8 +42,8 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "25.6.0",
-    "@types/react": "19.2.14",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
     "eslint": "^9.39.0",
     "eslint-config-next": "^16.2.4",
     "postcss": "^8.5.10",
@@ -55,8 +51,8 @@
     "typescript": "6.0.3"
   },
   "overrides": {
-    "@types/react": "19.2.14",
-    "katex": "^0.19.6",
+    "@types/react": "19.3.4",
+    "katex": "^0.19.8",
     "postcss-selector-parser": "^6.1.6"
   }
 }
