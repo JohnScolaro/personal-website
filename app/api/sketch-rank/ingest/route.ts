@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import sketchRankSecurity from "../../../../lib/encryption";
-import { sql } from "@vercel/postgres";
+import { getSql } from "../../../../lib/db";
 
 export async function POST(request: Request) {
   const body = await request.json();
@@ -18,6 +18,7 @@ export async function POST(request: Request) {
   }
 
   try {
+    const sql = getSql();
     await sql`INSERT INTO SketchRankResults (winnerId, loserId, sessionId, timestamp, year) VALUES (${winnerId}, ${loserId}, ${sessionId}, NOW(), ${year});`;
   } catch (error) {
     return NextResponse.json({ error }, { status: 500 });
