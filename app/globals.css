@@ -1,6 +1,6 @@
 @import 'tailwindcss';
 
-@config '../tailwind.config.js';
+@plugin "@tailwindcss/typography";
 
 /* Restore Tailwind v3 breakpoints (v4 uses rem, which scales with the 18px root font-size). */
 @theme {
