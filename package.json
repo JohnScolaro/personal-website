@@ -5,7 +5,9 @@
     "build": "next build",
     "predev": "node scripts/generate-blog-image-sizes.mjs",
     "dev": "next dev",
-    "start": "next start"
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",

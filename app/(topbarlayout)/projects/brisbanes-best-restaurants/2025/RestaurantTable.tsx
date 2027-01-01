@@ -28,7 +28,7 @@ export default function RestaurantTable({ data }) {
   const [showMap, setShowMap] = useState(false);
 
   const sortedRestaurants = useMemo(() => {
-    let filtered = data || [];
+    const filtered = data || [];
     const restaurantsWithScores = filtered.map((restaurant) => ({
       ...restaurant,
       wilson_score: wilsonScoreInterval(
