@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { sql } from "@vercel/postgres";
+import { getSql } from "../../../../lib/db";
 
 export const fetchCache = "force-no-store";
 export const revalidate = 0;
@@ -16,6 +16,7 @@ export async function GET(request: Request) {
   }
 
   try {
+    const sql = getSql();
     const result = await sql`
         SELECT
             COUNT(*) AS total_votes,

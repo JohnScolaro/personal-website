@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { sql } from "@vercel/postgres";
+import { getSql } from "../../../../lib/db";
 
 export const fetchCache = "force-no-store";
 export const revalidate = 0;
@@ -9,6 +9,7 @@ export async function GET(request: Request) {
   const year = url.searchParams.get("year");
 
   try {
+    const sql = getSql();
     const result = await sql`SELECT
           playerId AS Id,
           SUM(winnerCount) AS TotalWins,
