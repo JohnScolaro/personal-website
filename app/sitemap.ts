@@ -1,22 +1,23 @@
-import { getNumSketchRankPhotos } from '../lib/sketch-rank/sketch-rank'
+import type { MetadataRoute } from "next";
+import { getNumSketchRankPhotos } from "../lib/sketch-rank/sketch-rank";
 import { getSortedPostsData } from "../lib/posts";
 import { getSortedRecipeData } from "../lib/recipes";
-import {getAllSketchRankYears} from "./(topbarlayout)/sketch-rank/utils";
+import { getAllSketchRankYears } from "./(topbarlayout)/sketch-rank/utils";
 
-export default async function sitemap() {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const URL = "https://johnscolaro.xyz";
 
   // Other pages of the website.
-  const routes = ["" , "/resume", "/links"];
+  const routes = ["", "/resume", "/links"];
 
   // Fetch posts data and generate routes
   const postsData = getSortedPostsData();
-  const blogRoutes = postsData.map(post => `/blog/${post.id}`);
+  const blogRoutes = postsData.map((post) => `/blog/${post.id}`);
   const allBlogRoutes = ["/blog", ...blogRoutes];
 
   // Fetch recipe data and generate routes
   const recipeData = getSortedRecipeData();
-  const recipeRoutes = recipeData.map(recipe => `/recipes/${recipe.id}`);
+  const recipeRoutes = recipeData.map((recipe) => `/recipes/${recipe.id}`);
   const allRecipeRoutes = ["/recipes", ...recipeRoutes];
 
   const sketchRankRoutes = ["/sketch-rank"];
@@ -36,12 +37,18 @@ export default async function sitemap() {
     "/projects/brisbanes-best-restaurants/2025",
     "/projects/brisbanes-best-restaurants/2026",
     "/projects/so-you-think-you-know-brisbane",
-    "/projects/uber-eats-visualiser"
+    "/projects/uber-eats-visualiser",
   ];
-  
-  const allRoutes = [...routes, ...allBlogRoutes, ...allRecipeRoutes, ...customProjectRoutes, ...sketchRankRoutes].map((route) => ({
+
+  const allRoutes = [
+    ...routes,
+    ...allBlogRoutes,
+    ...allRecipeRoutes,
+    ...customProjectRoutes,
+    ...sketchRankRoutes,
+  ].map((route) => ({
     url: `${URL}${route}`,
   }));
- 
+
   return allRoutes;
 }

@@ -43,9 +43,9 @@ export default async function Page({
 
   const metaData = getSketchRankMetaData(resolvedParams.year);
 
-  var title = "";
-  var description = "";
-  var author = "";
+  let title = "";
+  let description = "";
+  let author = "";
 
   if (id.toString() in metaData) {
     const imageSpecificMetaData = metaData[id.toString()];
