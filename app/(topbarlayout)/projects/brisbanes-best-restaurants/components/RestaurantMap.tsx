@@ -63,7 +63,7 @@ const RestaurantMap: React.FC<Props> = ({ restaurants }) => {
 
         {activeRes && (
           <Overlay anchor={[activeRes.lat, activeRes.lng]} offset={[0, 45]}>
-            <div className="bg-white p-3 rounded shadow-xl border border-gray-200 min-w-[180px] z-50">
+            <div className="bg-white p-3 rounded-sm shadow-xl border border-gray-200 min-w-[180px] z-50">
               <div className="flex justify-between items-start mb-1">
                 <strong className="text-sm font-bold text-gray-900">
                   {activeRes.name}

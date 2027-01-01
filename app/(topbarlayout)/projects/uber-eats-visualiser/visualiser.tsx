@@ -540,7 +540,7 @@ export default function UberEatsAnalysisPage() {
             <div>
               <label
                 htmlFor="file-upload"
-                className="cursor-pointer inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded shadow"
+                className="cursor-pointer inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-sm shadow-sm"
               >
                 Select CSV File
                 <input

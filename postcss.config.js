@@ -1,6 +1,8 @@
+const path = require('path');
+
 module.exports = {
   plugins: {
-    tailwindcss: {},
-    autoprefixer: {},
+    '@tailwindcss/postcss': {},
+    [path.resolve(process.cwd(), 'scripts/postcss-typography-layer.cjs')]: {},
   },
 }

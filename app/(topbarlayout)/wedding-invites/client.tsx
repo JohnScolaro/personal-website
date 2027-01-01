@@ -127,7 +127,7 @@ export default function WeddingRSVP() {
                 className="mb-6 rounded-full"
                 style={{ animation: "pulse-border 2s infinite alternate" }}
             />
-            <div className="max-w-screen-md w-full px-6 py-8 bg-white rounded-xl shadow-lg">
+            <div className="max-w-(--breakpoint-md) w-full px-6 py-8 bg-white rounded-xl shadow-lg">
                 <h1 className="text-5xl font-extrabold text-pink-600 text-center">
                     You're Invited to
                     <br /> Helen & John's Wedding!
@@ -154,7 +154,7 @@ export default function WeddingRSVP() {
                             <Image
                                 src="/images/wedding-invite/entrance.jpg"
                                 alt="Brisbane Powerhouse Main Entrance"
-                                className="w-64 h-auto rounded"
+                                className="w-64 h-auto rounded-sm"
                                 width={500}
                                 height={500}
                             />
@@ -189,7 +189,7 @@ export default function WeddingRSVP() {
 
             {!validCode ? (
                 // <div className="mt-6 bg-white p-6 rounded-2xl shadow-xl w-96">
-                <div className="mt-6 bg-white p-6 rounded-2xl shadow-xl max-w-screen-md">
+                <div className="mt-6 bg-white p-6 rounded-2xl shadow-xl max-w-(--breakpoint-md)">
                     <input type="text" placeholder="Enter your RSVP code" value={rsvpCode} onChange={(e) => setRsvpCode(e.target.value)} className="w-full p-2 border rounded-md mb-3" />
                     <button onClick={handleCodeSubmit} className="w-full p-2 bg-blue-500 text-white rounded-md hover:bg-blue-700">Submit Code</button>
                 </div>
