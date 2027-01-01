@@ -50,7 +50,7 @@ export default function Card({
             <Link
               key={tag}
               href={`/blog?tag=${encodeURIComponent(tag)}`}
-              className={`px-2 py-1 text-xs font-semibold text-white ${tagColor} rounded-full hover:bg-opacity-80 transition`}
+              className={`px-2 py-1 text-xs font-semibold text-white ${tagColor} rounded-full hover:opacity-80 transition`}
             >
               {tag}
             </Link>

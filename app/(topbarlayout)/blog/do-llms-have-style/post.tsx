@@ -183,7 +183,7 @@ function GothicCard({ children }: { children: React.ReactNode }) {
 function MinimalistCard({ children }: { children: string }) {
   return (
     <div className="flex items-center justify-center">
-      <div className="w-full max-w-md bg-white shadow-sm border border-neutral-200 rounded-2xl p-6 md:p-8 transition-shadow duration-300 hover:shadow-md">
+      <div className="w-full max-w-md bg-white shadow-xs border border-neutral-200 rounded-2xl p-6 md:p-8 transition-shadow duration-300 hover:shadow-md">
         <p className="text-neutral-800 text-lg md:text-xl leading-relaxed tracking-wide text-center">
           {children}
         </p>
@@ -256,7 +256,7 @@ function BrutalistCard({ children }: { children: string }) {
   return (
     <div className="flex items-center justify-center">
       <div className="w-full max-w-md border-4 border-black bg-white px-6 py-10 shadow-[8px_8px_0_0_#000] transition-all hover:shadow-[12px_12px_0_0_#000]">
-        <p className="text-black font-mono text-xl md:text-2xl font-bold uppercase tracking-widest text-center leading-tight break-words">
+        <p className="text-black font-mono text-xl md:text-2xl font-bold uppercase tracking-widest text-center leading-tight wrap-break-word">
           {children}
         </p>
       </div>
@@ -277,14 +277,14 @@ function BrutalistCard({ children }: { children: string }) {
 function BananaCard({ children }: { children: string }) {
   return (
     <div className="flex items-center justify-center">
-      <div className="relative max-w-md w-full rounded-[2rem] p-6 sm:p-10 shadow-2xl border-4 border-yellow-400 bg-gradient-to-tr from-yellow-300 via-yellow-200 to-yellow-100">
+      <div className="relative max-w-md w-full rounded-4xl p-6 sm:p-10 shadow-2xl border-4 border-yellow-400 bg-linear-to-tr from-yellow-300 via-yellow-200 to-yellow-100">
         <div className="absolute -top-6 -left-6 w-16 h-16 rounded-full bg-yellow-400 border-4 border-white transform rotate-[-20deg] shadow-lg flex items-center justify-center text-white text-3xl">
           🍌
         </div>
         <h1 className="text-center text-yellow-900 font-bold text-xl sm:text-2xl leading-snug tracking-wide">
           {children}
         </h1>
-        <div className="absolute bottom-[-20px] right-[-20px] w-24 h-24 bg-yellow-500 rounded-full rotate-[25deg] shadow-md flex items-center justify-center border-4 border-yellow-300 text-white text-2xl">
+        <div className="absolute bottom-[-20px] right-[-20px] w-24 h-24 bg-yellow-500 rounded-full rotate-25 shadow-md flex items-center justify-center border-4 border-yellow-300 text-white text-2xl">
           🍌
         </div>
       </div>
@@ -318,7 +318,7 @@ function AnimationOverloadCard({ children }: { children: string }) {
         }}
         ref={bgRef}
       >
-        <div className="absolute inset-0 opacity-20 animate-gradient bg-gradient-to-br from-pink-500 via-blue-500 to-green-500 blur-2xl" />
+        <div className="absolute inset-0 opacity-20 animate-gradient bg-linear-to-br from-pink-500 via-blue-500 to-green-500 blur-2xl" />
 
         <p className="relative text-white text-center text-lg md:text-2xl font-extrabold animate-bounce tracking-wide animate-text-flicker z-10">
           {children}
@@ -407,7 +407,7 @@ function CryingBabyFlightCard({ children }: { children: string }) {
   return (
     <div className="flex items-center justify-center">
       <div
-        className={`relative max-w-md w-full p-6 rounded-3xl border-4 border-red-400 shadow-[0_0_60px_rgba(255,0,0,0.2)] bg-gradient-to-br from-gray-800 to-gray-700 text-white font-semibold text-lg md:text-xl text-center leading-snug tracking-tight transition-transform duration-300 ${
+        className={`relative max-w-md w-full p-6 rounded-3xl border-4 border-red-400 shadow-[0_0_60px_rgba(255,0,0,0.2)] bg-linear-to-br from-gray-800 to-gray-700 text-white font-semibold text-lg md:text-xl text-center leading-snug tracking-tight transition-transform duration-300 ${
           shake ? "animate-shake" : ""
         }`}
       >
@@ -475,8 +475,8 @@ function TheWayIAreCard({ children }: { children: string }) {
   return (
     <div className="flex items-center justify-center">
       <div className="relative w-full max-w-md md:max-w-2xl text-center">
-        <div className="absolute inset-0 blur-3xl opacity-40 animate-pulse bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 rounded-3xl z-0" />
-        <div className="relative z-10 rounded-3xl border border-gray-700 bg-black bg-opacity-70 shadow-[0_0_40px_rgba(0,255,255,0.2)] backdrop-blur-xl p-6 md:p-10">
+        <div className="absolute inset-0 blur-3xl opacity-40 animate-pulse bg-linear-to-r from-cyan-400 via-purple-500 to-pink-500 rounded-3xl z-0" />
+        <div className="relative z-10 rounded-3xl border border-gray-700 bg-black/70 shadow-[0_0_40px_rgba(0,255,255,0.2)] backdrop-blur-xl p-6 md:p-10">
           <div className="text-white text-xl md:text-3xl font-extrabold tracking-wide font-mono neon-text">
             {children}
           </div>
@@ -518,13 +518,13 @@ function GeminiBananaCard({ children }: { children: string }) {
       <div className="group relative w-full max-w-xs transform transition-all duration-300 ease-in-out hover:-rotate-3 hover:scale-105 sm:max-w-sm md:max-w-md">
         {/* The Stem */}
         <div
-          className="absolute -top-4 left-10 h-8 w-5 -rotate-45 transform rounded-t-full rounded-b-sm bg-gradient-to-b from-[#6b4a2f] to-[#4a3420] shadow-sm transition-all duration-300 ease-in-out group-hover:-translate-y-1 sm:left-12"
+          className="absolute -top-4 left-10 h-8 w-5 -rotate-45 transform rounded-t-full rounded-b-sm bg-linear-to-b from-[#6b4a2f] to-[#4a3420] shadow-xs transition-all duration-300 ease-in-out group-hover:-translate-y-1 sm:left-12"
           aria-hidden="true"
         />
 
         {/* The Brown Bottom Tip */}
         <div
-          className="absolute -bottom-2 right-10 z-20 h-4 w-4 rotate-12 transform rounded-full bg-[#4a3420] shadow-sm sm:right-12"
+          className="absolute -bottom-2 right-10 z-20 h-4 w-4 rotate-12 transform rounded-full bg-[#4a3420] shadow-xs sm:right-12"
           aria-hidden="true"
         />
 
@@ -536,7 +536,7 @@ function GeminiBananaCard({ children }: { children: string }) {
 
         {/* The main body of the banana card */}
         <div
-          className="relative z-10 flex min-h-[100px] items-center justify-center bg-gradient-to-br from-yellow-300 via-yellow-400 to-yellow-500 p-6 text-stone-800 shadow-lg ring-2 ring-yellow-500/50 sm:p-8"
+          className="relative z-10 flex min-h-[100px] items-center justify-center bg-linear-to-br from-yellow-300 via-yellow-400 to-yellow-500 p-6 text-stone-800 shadow-lg ring-2 ring-yellow-500/50 sm:p-8"
           style={{
             // These border-radius values create the curved, organic banana shape
             borderTopLeftRadius: "50% 100%",

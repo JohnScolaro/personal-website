@@ -19,7 +19,7 @@ export default function StyledButton({
 
   // Define base styles for the button
   const baseClasses =
-    "focus:outline-none text-white font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2";
+    "focus:outline-hidden text-white font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2";
 
   // Conditional classes for different colors and disabled states
   const colorClasses =

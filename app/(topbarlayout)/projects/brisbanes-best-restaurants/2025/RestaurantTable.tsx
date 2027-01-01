@@ -86,9 +86,9 @@ export default function RestaurantTable({ data }) {
 
   return (
     <div className="max-w-7xl mx-auto p-4">
-      <div className="my-4 space-y-2 bg-gray-200 rounded p-2">
+      <div className="my-4 space-y-2 bg-gray-200 rounded-sm p-2">
         {/* Restored your original Toggle Styles */}
-        <div className="flex items-center gap-2 bg-gray-300 rounded p-2">
+        <div className="flex items-center gap-2 bg-gray-300 rounded-sm p-2">
           <span className="text-xs sm:text-sm text-gray-600">Best</span>
           <label className="inline-flex items-center cursor-pointer">
             <input
@@ -97,12 +97,12 @@ export default function RestaurantTable({ data }) {
               checked={!bestMode}
               onChange={() => setBestMode(!bestMode)}
             />
-            <div className="relative w-11 h-6 bg-blue-600 rounded-full peer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all after:translate-x-0 peer-checked:after:translate-x-full"></div>
+            <div className="relative w-11 h-6 bg-blue-600 rounded-full peer after:content-[''] after:absolute after:top-[2px] after:inset-s-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all after:translate-x-0 peer-checked:after:translate-x-full"></div>
           </label>
           <span className="text-xs sm:text-sm text-gray-600">Worst</span>
         </div>
 
-        <div className="flex items-center gap-2 bg-gray-300 rounded p-2">
+        <div className="flex items-center gap-2 bg-gray-300 rounded-sm p-2">
           <span className="text-xs sm:text-sm text-gray-600">Table</span>
           <label className="inline-flex items-center cursor-pointer">
             <input
@@ -111,12 +111,12 @@ export default function RestaurantTable({ data }) {
               checked={showMap}
               onChange={() => setShowMap(!showMap)}
             />
-            <div className="relative w-11 h-6 bg-blue-600 rounded-full peer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all after:translate-x-0 peer-checked:after:translate-x-full"></div>
+            <div className="relative w-11 h-6 bg-blue-600 rounded-full peer after:content-[''] after:absolute after:top-[2px] after:inset-s-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all after:translate-x-0 peer-checked:after:translate-x-full"></div>
           </label>
           <span className="text-xs sm:text-sm text-gray-600">Map</span>
         </div>
 
-        <div className="bg-gray-300 rounded p-2">
+        <div className="bg-gray-300 rounded-sm p-2">
           <div className="flex justify-between items-center">
             <span className="text-xs sm:text-sm text-gray-600">
               Rating More Important
