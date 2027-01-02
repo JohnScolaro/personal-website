@@ -1,6 +1,5 @@
 import fs from "fs";
 import matter from "gray-matter";
-import sizeOf from "image-size";
 import path, { join } from "path";
 import { imageSize } from "image-size";
 

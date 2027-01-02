@@ -1,7 +1,12 @@
+import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/react";
 import "./globals.css";
 import "highlight.js/styles/devibeans.css";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://johnscolaro.xyz"),
+};
 
 export default function RootLayout({
   children,

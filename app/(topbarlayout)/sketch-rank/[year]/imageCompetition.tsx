@@ -105,7 +105,7 @@ export default function ImageCompetition(props: ImageCompetitionProps) {
               width={500}
               height={500}
               loading="eager"
-              onLoad={(event) => {
+              onLoad={() => {
                 setImage1Loading(false);
               }}
               onClick={() => {
@@ -131,7 +131,7 @@ export default function ImageCompetition(props: ImageCompetitionProps) {
               width={500}
               height={500}
               loading="eager"
-              onLoad={(event) => {
+              onLoad={() => {
                 setImage2Loading(false);
               }}
               onClick={() => {
