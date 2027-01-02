@@ -54,7 +54,7 @@ export default function WeddingRSVP() {
     const [validCode, setValidCode] = useState(false);
 
     useEffect(() => {
-        const effect = emojiCursor({ emoji: ["❤️"] });
+        emojiCursor({ emoji: ["❤️"] });
 
         return () => {
             document.querySelectorAll(".emojiCursor").forEach(el => el.remove());

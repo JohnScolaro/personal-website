@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import SuburbGuesser from "./suburbGuesser";
 
 export const metadata: Metadata = {
