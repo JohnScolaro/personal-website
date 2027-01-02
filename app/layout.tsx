@@ -6,6 +6,12 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://johnscolaro.xyz"),
+  openGraph: {
+    siteName: "John Scolaro",
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({
