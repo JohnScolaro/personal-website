@@ -18,13 +18,26 @@ export async function generateMetadata({
   const { id } = await params;
   const postData = await getPostData(id);
 
-  const imagePath = path.join(
+  const customImagePath = path.join(
     process.cwd(),
     "public",
     "images",
     "preview_images",
     `${postData.id}.png`,
   );
+  const fallbackImagePath = path.join(
+    process.cwd(),
+    "public",
+    "images",
+    "preview_images",
+    "johns_website.png",
+  );
+
+  const hasCustomImage = fs.existsSync(customImagePath);
+  const imagePath = hasCustomImage ? customImagePath : fallbackImagePath;
+  const imageFileName = hasCustomImage
+    ? `${postData.id}.png`
+    : "johns_website.png";
 
   let images;
 
@@ -33,10 +46,10 @@ export async function generateMetadata({
     const dimensions = imageSize(imageBuffer);
     images = [
       {
-        url: `https://johnscolaro.xyz/images/preview_images/${postData.id}.png`,
+        url: `https://johnscolaro.xyz/images/preview_images/${imageFileName}`,
         width: dimensions.width,
         height: dimensions.height,
-        alt: "An image of John and Helen",
+        alt: postData.title,
       },
     ];
   }
@@ -47,7 +60,14 @@ export async function generateMetadata({
     openGraph: {
       title: postData.title,
       description: postData.description,
-      url: `https://johnscolaro.xyz/${postData.id}`,
+      url: `https://johnscolaro.xyz/blog/${postData.id}`,
+      siteName: "John Scolaro",
+      ...(images && { images }),
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: postData.title,
+      description: postData.description,
       ...(images && { images }),
     },
   };
